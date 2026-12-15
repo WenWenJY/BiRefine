@@ -4,7 +4,7 @@ This directory contains the code and selected best checkpoints needed to reprodu
 
 ## Included methods
 
-- E19 bidirectional BiRefine with full mask-to-centerline and centerline-to-mask interaction.
+- Bidirectional BiRefine with full mask-to-centerline and centerline-to-mask interaction.
 - Original Nguyen model.
 - Nguyen-light centerline-only and mask-only variants.
 - Noninteractive two-stream model.
@@ -80,8 +80,9 @@ The package contains one selected best checkpoint per learned manuscript model:
 | SegElegans | `checkpoints/baselines/SegElegans_best_model.pth`                                                                                |
 
 Morphological skeletonization and medial-axis extraction have no learned parameters. E19 checkpoints fine-tuned on the Omnipose worm, Mating, and CSB-1 datasets are under `checkpoints/public_finetuned/`.
+Dataset and Checkpoints can be obtained from: https://pan.baidu.com/s/16QgwqpFfW6gnCk9gCyXQnQ?pwd=d338 提取码: d338
 
-## Train E19 BiRefine
+## Train BiRefine
 
 ```powershell
 python experiments/run_e19_shape_topology_from_scratch.py `
