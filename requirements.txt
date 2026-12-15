@@ -1,0 +1,10 @@
+numpy
+scipy
+opencv-python
+Pillow
+tifffile
+scikit-image
+tqdm
+torch
+torchvision
+detectron2

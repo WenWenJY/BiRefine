@@ -1,0 +1,1 @@
+"""Centerline extraction baselines."""
