@@ -17,7 +17,7 @@ Omnipose model code is intentionally excluded. The Omnipose worm dataset remains
 
 ## Directory layout
 
-- `model/`: Nguyen, lightweight, two-stream, and E19 BiRefine architectures.
+- `model/`: Nguyen, lightweight, two-stream, and BiRefine architectures.
 - `dataprocess/`: dataset splitting, patch generation, mask conversion, centerline generation, distance maps, and ROI preparation.
 - `postprocess/`: centerline connection and geometric post-processing utilities.
 - `other_methods/centerline/`: morphological, clDice, and DeepSkeleton baselines.
@@ -67,7 +67,7 @@ The package contains one selected best checkpoint per learned manuscript model:
 
 | Manuscript model | Checkpoint                                                                                                                       |
 |---|----------------------------------------------------------------------------------------------------------------------------------|
-| E19 BiRefine | `checkpoints/birefine/E19_BiRefine_best_model.pth` `checkpoints/birefine/E19_BiRefine_best_model2.pth`                           |
+| BiRefine | `checkpoints/birefine/E19_BiRefine_best_model.pth` `checkpoints/birefine/E19_BiRefine_best_model2.pth`                           |
 | Nguyen | `checkpoints/ablation/Nguyen_original_best_model.pth`                                                                            |
 | Nguyen-light centerline-only | `checkpoints/ablation/Nguyen_light_centerline_only_best_model.pth`                                                               |
 | Nguyen-light mask-only | `checkpoints/ablation/Nguyen_light_mask_only_best_model.pth`                                                                     |
@@ -123,7 +123,7 @@ python -m other_methods.instance_segmentation.segelegans_train --train-root D:/d
 
 Morphological skeleton and medial-axis inference are provided by `other_methods/centerline/morph_skeleton.py`.
 
-## E19 inference and CGIC
+## BiRefine inference and CGIC
 
 First export semantic mask and centerline predictions:
 
