@@ -67,13 +67,13 @@ The package contains one selected best checkpoint per learned manuscript model:
 
 | Manuscript model | Checkpoint                                                                                                                       |
 |---|----------------------------------------------------------------------------------------------------------------------------------|
-| BiRefine | `checkpoints/birefine/E19_BiRefine_best_model.pth` `checkpoints/birefine/E19_BiRefine_best_model2.pth`                           |
+| BiRefine | `checkpoints/birefine/E19_BiRefine_best_model.pth`                            |
 | Nguyen | `checkpoints/ablation/Nguyen_original_best_model.pth`                                                                            |
 | Nguyen-light centerline-only | `checkpoints/ablation/Nguyen_light_centerline_only_best_model.pth`                                                               |
 | Nguyen-light mask-only | `checkpoints/ablation/Nguyen_light_mask_only_best_model.pth`                                                                     |
-| Noninteractive two-stream | `checkpoints/ablation/Two_stream_no_interaction_best_model.pth` `checkpoints/ablation/Two_stream_no_interaction_best_model2.pth` |
-| M-to-C only | `checkpoints/ablation/M_to_C_only_best_model.pth` `checkpoints/ablation/M_to_C_only_best_model2.pth`                             |
-| C-to-M only | `checkpoints/ablation/C_to_M_only_best_model.pth` `checkpoints/ablation/C_to_M_only_best_model2.pth`                             |
+| Noninteractive two-stream | `checkpoints/ablation/Two_stream_no_interaction_best_model.pth` |
+| M-to-C only | `checkpoints/ablation/M_to_C_only_best_model.pth`                            |
+| C-to-M only | `checkpoints/ablation/C_to_M_only_best_model.pth`                             |
 | clDice | `checkpoints/baselines/clDice_best_model.pth`                                                                                    |
 | DeepSkeleton | `checkpoints/baselines/DeepSkeleton_best_model.pth`                                                                              |
 | Mask R-CNN | `checkpoints/baselines/Mask_RCNN_model_final.pth`                                                                                |
